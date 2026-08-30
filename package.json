@@ -1,0 +1,37 @@
+{
+  "name": "whatport",
+  "version": "0.1.0",
+  "description": "Offline port → service lookup for your terminal. What runs on port 5432? Instant answers, no network.",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "whatport": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test/whatport.test.mjs && node test/cli.test.mjs"
+  },
+  "keywords": [
+    "port",
+    "ports",
+    "network",
+    "iana",
+    "cli",
+    "terminal",
+    "lookup",
+    "offline"
+  ],
+  "license": "MIT",
+  "author": "v01dst",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/v01dst/whatport.git"
+  }
+}
